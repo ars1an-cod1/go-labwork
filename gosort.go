@@ -9,7 +9,6 @@ import (
 	"strings"
 	"sync"
 )
- 
 // Fill in your details: plain ASCII, no spaces (for example "Anna", "Berzina", "221RDB123").
 const (
 	StudentName    = "MehmetArslan"
